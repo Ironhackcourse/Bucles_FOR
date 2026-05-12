@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="src/css/style.css">
+        <title>Bucles FOR</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="exercise card">
+                <h1>los números</h1>
+                <div class="question-group">
+                    <div class="resultado">
+                        <label for="resultado" id="resultado"></label>
+                    </div>
+                    <button onclick="numeros()">Realizar Cálculo</button>
+                </div>
+            </div>
+
+            <div class="exercise card">
+                <h1>Números pares: </h1>
+                <div class="question-group">
+                    <input type="number" id="num1" name="num1"
+                        placeholder="Ingresar Inicio">
+                    <input type="number" id="num2" name="num2"
+                        placeholder="Ingrsar Final">
+                    <div class="resultado" id="res">
+                    </div>
+                    <button onclick="pares()">Realizar Cálculo</button>
+                </div>
+            </div>
+
+            <div class="exercise card">
+                <h1>Carrito: </h1>
+                <div class="question-group">
+                    <input type="number" id="prod1"
+                        placeholder="Ingresa precio producto">
+
+                    <div class="resultado" id="result">
+                    </div>
+                    <button onclick="agregarProducto()">
+                        Agregar producto
+                    </button>
+
+                    <button onclick="calcularTotal()">Realizar Cálculo</button>
+
+                </div>
+            </div>
+
+        </div>
+
+        <script src="src/js/main.js"></script>
+    </body>
+</html>
